@@ -1,6 +1,6 @@
 # Welcome to the mq-cph wiki!
 
-The current documentation for CPH is provided in the [cph.pdf](cph.pdf)
+The current documentation for CPH is provided in the [cph.pdf](https://github.com/ibm-messaging/mq-cph/blob/master/cph.pdf) file.
 
 # Overview
 
@@ -16,15 +16,15 @@ On Microsoft Windows, you can use the included VC++ 2005 project.
 
 # Usage
 
-Please see ([cph.pdf](cph.pdf))
+Please see ([cph.pdf](https://github.com/ibm-messaging/mq-cph/blob/master/cph.pdf))
 
 # Troubleshooting
 
-Please see ([cph.pdf](cph.pdf))
+Please see ([cph.pdf](https://github.com/ibm-messaging/mq-cph/blob/master/cph.pdf))
 
 # Issues and contributions
 
-For issues relating specifically to CPH, please use the [GitHub issue tracker](https://github.com/ibm-messaging/mq-cph/issues). For more general issues relating to IBM MQ, please use the [messaging community](https://developer.ibm.com/answers/?community=messaging). If you do submit a Pull Request related to this source code, please indicate in the Pull Request that you accept and agree to be bound by the terms of the [IBM Contributor License Agreement](CLA.md).
+For issues relating specifically to CPH, please use the [GitHub issue tracker](https://github.com/ibm-messaging/mq-cph/issues). For more general issues relating to IBM MQ, please use the [messaging community](https://developer.ibm.com/answers/?community=messaging). If you do submit a Pull Request related to this source code, please indicate in the Pull Request that you accept and agree to be bound by the terms of the [IBM Contributor License Agreement](https://github.com/ibm-messaging/mq-cph/blob/master/CLA.md).
 
 # License
 
