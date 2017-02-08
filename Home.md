@@ -4,7 +4,7 @@ The current documentation for CPH is provided in the [cph.pdf](https://github.co
 
 # Overview
 
-CPH (the IBM MQ C Performance Harness) is a performance test tool for [IBM® MQ](http://www-03.ibm.com/software/products/en/ibm-mq).  The source can be found on the [ibm-messaging GitHub](https://ibm-messaging.github.io/mq-cph).
+CPH (the IBM MQ C Performance Harness) is a performance test tool for [IBM® MQ](http://www-03.ibm.com/software/products/en/ibm-mq).  The source can be found on the [ibm-messaging GitHub](https://github.com/ibm-messaging/mq-cph).
 
 # Build
 After extracting the code from this repository, you can build an image with the latest version of MQ using the following command:
